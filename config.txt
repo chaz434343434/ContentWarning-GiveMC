@@ -1,0 +1,4 @@
+# Restart the game after changing this. Everyone in the lobby should use the same price.
+Price=0
+# false = never download newer versions of this mod
+AutoUpdate=true
